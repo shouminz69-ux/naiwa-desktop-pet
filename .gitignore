@@ -1,0 +1,19 @@
+# Local build output and editor state
+/bin/
+/artifacts/
+/.vs/
+*.user
+*.suo
+*.pdb
+
+# Character artwork and compiled programs are not part of this source release.
+*.png
+*.ico
+*.gif
+*.mp4
+*.exe
+*.zip
+
+# Local machine files
+Thumbs.db
+Desktop.ini
